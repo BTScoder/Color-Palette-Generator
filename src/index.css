@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-DM: 'DM Sans', sans-serif;
+  --background-image-conic-wheel: conic-gradient(#4b9e8b 0deg 65deg, #8099bb 65deg 130deg, #e5b64a 130deg 195deg, #d77664 195deg 260deg, #7a9cda 260deg 315deg, #84b47c 315deg);
+}
+
+.wheel-monochrome {
+  background: conic-gradient(#dce0df 0deg 70deg, #9daeb4 70deg 140deg, #71889f 140deg 210deg, #496985 210deg 280deg, #dce0df 280deg);
+}
+
+.wheel-analogous {
+  background: conic-gradient(#59aa97 0deg 75deg, #528dba 75deg 150deg, #59aa97 150deg 225deg, #d69a58 225deg 300deg, #59aa97 300deg);
+}
+
+.wheel-complementary {
+  background: conic-gradient(#e4b54c 0deg 90deg, #528dba 90deg 180deg, #e4b54c 180deg 270deg, #528dba 270deg);
+}
+
+.wheel-triadic {
+  background: conic-gradient(#d77a61 0deg 70deg, #528dba 70deg 140deg, #85a96f 140deg 210deg, #d77a61 210deg 280deg, #528dba 280deg);
+}
